@@ -1,0 +1,134 @@
+/*Navbar responsiveness*/
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    gap: 20px;
+    list-style: none;
+    padding-bottom: 40px;
+}
+.nav-list{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    list-style: none;
+    align-content: center;
+}
+
+/*Menu COntainer responsiveness*/
+
+.menu-container{
+    display: flex;
+    justify-content: left;
+    padding: 40px;
+}
+
+/*About Respnsiveness*/
+.about-container{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    align-content: left;
+    gap: 20px;
+    padding: 20px 20px 20px;
+}
+
+
+/*Hobies rsponsiveness*/
+
+.hobies-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    padding: 20px 20px 20px 20px;
+    align-content: center;
+}
+
+/*Skills responsiveness*/
+
+.skills-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction:row;
+    padding: 20px 20px 20px 20px;
+    margin:  20px 20px 20px 20px;
+    align-content: center;
+}
+
+/*Project Responsiveness*/
+.projects-container{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: center;
+}
+
+
+/*COntact Responsiveness*/
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    align-self: center; 
+    max-width: 400px;
+    padding: 40px 40px 40px 40px;
+
+}
+
+/*MEDIA QURIES BASED ON SCREENS*/
+
+/*Media Query for smaller screens*/
+@media (max-width: 768px) {
+
+    /*header styles*/
+    *{
+       margin: 0;
+       padding: 0; 
+       text-align: center;
+    }
+    .navbar{
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+    }
+    .profile{
+        max-width: 270px;
+    }
+    .main-heading{
+        font-family: 'Segoe UI';
+    }
+
+    /*Genric Styles*/
+    .main-heading{
+        text-align: center;
+    }
+
+    /*Hobies styles for mobile screens */
+
+    .hobies-container{
+        display: flex;
+        flex-direction: column;
+    }
+    .skills-container{
+        display: flex;
+        flex-direction: column;
+    }
+    .projects-container{
+        display: flex;
+        flex-direction: column;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        max-width: 200px;
+    }
+    footer{
+        max-width: 200px;
+        text-align: center;
+    }
+
+}

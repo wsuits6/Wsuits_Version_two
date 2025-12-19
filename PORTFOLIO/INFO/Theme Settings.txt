@@ -1,0 +1,28 @@
+Colors:
+Primary Accent Color (Buttons, Links, etc.): rgb(16, 132, 170) (A shade of blue)
+
+Background Color for the Body: white
+
+Background Color for Forms and Cards: #f8f8f8 (Light Gray)
+
+Text Color: #333 (Dark Gray)
+
+Hover Background Color for Links and Buttons: rgb(16, 132, 170) (Same blue as the primary accent)
+
+Fonts:
+Font Family: 'Segoe UI' (for most elements)
+
+Additional Styling Information:
+Button Hover Style:
+
+Background Color: rgb(16, 132, 170)
+
+Text Color: #fff (White)
+
+Border Radius: 7px
+
+Box Shadow: 1px 6px 10px rgba(0, 0, 0, 0.2)
+
+Text Shadow (for links and headings):
+
+2px 2px 5px rgba(0, 0, 0, 0.2) (A subtle shadow effect)

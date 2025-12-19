@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - Wsuits</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1 class="main-heading">Create a Wsuits Account</h1>
+    </header>
+    
+    <!-- Sign-Up Form Section -->
+    <section>
+        <div class="form-container">
+
+            <h2 class="Sign-Up-heading">Sign Up</h2>
+            
+            <!-- Sign-Up Form -->
+            <form method="POST">
+                
+                <!-- Full Name Input -->
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br>
+                
+                <!-- Email Input -->
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br>
+                
+                <!-- Password Input -->
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                <br>
+                
+                <!-- Confirm Password Input -->
+                <label for="confirm-password">Confirm Password:</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+                <br>
+                
+                <!-- Interests Input -->
+                <label for="interests">Your Interests:</label>
+                <input type="text" id="interests" name="interests" placeholder="E.g., Cybersecurity, Web Development" required>
+                <br>
+                
+                <!-- Hobbies Input -->
+                <label for="hobbies">Your Hobbies:</label>
+                <input type="text" id="hobbies" name="hobbies" placeholder="E.g., Coding, Reading, Gaming" required>
+                <br>
+                
+                <!-- Submit Button -->
+                <button type="submit" class="Sign-Up-btn">Create Account</button>
+            </form>
+
+            <!-- Link to Login Page -->
+            <p>Already have an account? <a href="login.html">Login</a></p>
+        </div>
+    </section>
+</body>
+<script src="Scripts/index.js"></script>
+</html>

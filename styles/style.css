@@ -1,0 +1,321 @@
+* {
+    font-family: 'Segoe UI';
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: white;
+    font-family: 'Segoe UI';
+}
+.p{
+    font-family: 'Segoe UI';
+    word-spacing: 5px;
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    font-size: 2.5em;
+    padding: 20px 20px 20px 20px;
+}
+span{
+    color: royalblue;
+
+}
+
+/*Logo styles*/
+.logo{
+    height: auto;
+    max-width: 300px;
+    box-shadow: 1px 6px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+    margin: 40px;
+}
+/*navbar styles*/
+
+.nav-list-container{
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+    justify-content: left;
+    list-style: none;
+    margin-top: 60px;  
+}
+.nav-list-container .item {
+    text-decoration: none;
+    font-family: 'Segoe UI';
+    font-weight: bold;
+    color:rgb(16, 132, 170);
+    text-align: center;
+    transition: 0.2s;
+    font-size: 1.2em;
+    margin-right: 40px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+   
+
+}
+.nav-list-container .item:hover{
+    background-color: rgb(16, 132, 170);
+    color: #fff;
+    font-family: 'Segoe UI';
+    padding: 10px 10px 10px 10px;
+    font-size: 1.3em;
+    font-weight: bold;
+    border-radius: 7px;
+    box-shadow: 1px 6px 10px rgba(0, 0, 0, 0.2);
+    
+}
+
+/*About Section */
+#About{
+    font-family: 'Segoe UI';
+}
+
+.main-heading{
+    font-family:'Segoe UI';
+    color:rgb(16, 132, 170);
+    font-weight: bold;
+    font-size: 4.5em;
+    text-align: center;
+    font-size: 4.5em;   
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    margin: 40px 0;
+    transition: transform 0.5s;
+}
+.main-heading:hover {
+    transform: scale(1.02);
+}
+/*About text styles*/
+.about-container p{
+    font-family: 'Segoe UI';
+    word-spacing: 5px;
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    font-size: 2.5em;
+    padding: 20px 20px 20px 20px;
+}
+.Branches-Container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.Branches-Container .img-card{
+    background-color: #f8f8f8;
+    padding: 20px 20px 20px 20px;
+    margin: 20px 20px 20px 20px;
+    border-radius: 20px;
+    box-shadow: 1px 6px 10px rgba(0, 0, 0, 0.2);
+}
+.branch-img{
+    border-radius: 8px;
+    box-shadow: 1px 10px 10px rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+}
+.branch-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.branch-content p{
+    font-family: 'Segoe UI';
+    font-size: 2em;
+
+}
+.branch-content a{
+    text-decoration: none;
+    font-family: 'Segoe UI';
+    font-weight: bold;
+    text-align: center;
+}
+
+/*Write the code for the branches cards and images */
+
+/*Contact section styles*/
+#Contact p{
+    font-family: 'Segoe UI';
+    word-spacing: 5px;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+    margin: 0 auto;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    width: 40%;
+    height: 40%;
+}
+form input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    transition: 100ms;
+    border: 2px solid #ccc;
+    font-size: 16px;
+    transition: border-color 0.3s ease, border-radius 0.3s ease;
+    text-align: center;
+}
+form label{
+    font-family: 'Segoe UI';
+    color:#333;
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    padding-left: 50px;
+    margin: 0  auto;
+    margin-bottom: 5px;
+}
+
+form input:focus {
+    border-color: rgb(16, 132, 170);
+    border-radius: 25px;
+    outline: none;
+}
+
+
+
+/*Branches container styles*/
+
+.Branches-Container{
+    display: flex;
+    justify-content:center;
+    
+}
+.heading{
+    color: rgb(16, 132, 170);
+    font-family: 'Segoe UI';
+    font-size: 2em;
+    text-align: center;
+    font-weight: bold;
+
+}
+.branch-card{
+    background-color: #f8f8f8;
+    padding: 20px 20px 20px 20px;
+    margin: 20px 20px 20px 20px;
+    border-radius: 20px;
+    box-shadow: 1px 6px 10px rgba(0, 0, 0, 0.2);
+    
+}
+.branch-card p{
+    font-family: 'Segoe UI';
+    word-spacing: 5px;
+    font-size: x-large;
+    font-weight: bold;
+    text-align: center;
+    color: #333;  
+    
+}
+
+/*Login Or signup section*/
+/* Login & Sign Up Section */
+.login-signup-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.login-signup-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.login-container, .signup-container {
+    background-color: #fafafa;
+    padding: 30px;
+    border-radius: 8px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.info-text {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #218838;
+}
+/*
+this is the style for the login page 
+*/
+
+.Sign-Up-heading{
+    font-family: 'Segoe UI';
+    color: rgb(16, 132, 170);
+    font-family: 'Segoe UI';
+    font-size: 2em;
+    text-align: center;
+    font-weight: bold;
+    padding: 20px;
+
+}
+.Sign-Up-btn{
+    text-decoration: none;
+    font-family: 'Segoe UI';
+    font-weight: bold;
+    color:rgb(16, 132, 170);
+    text-align: center;
+    transition: 0.2s;
+    font-size: 1.2em;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    border-style: none;
+}
+.Sign-Up-btn:hover{
+    background-color: rgb(16, 132, 170);
+    color: #fff;
+    font-family: 'Segoe UI';
+    padding: 10px 10px 10px 10px;
+    font-size: 1.3em;
+    font-weight: bold;
+    border-radius: 7px;
+    box-shadow: 1px 6px 10px rgba(0, 0, 0, 0.2);
+    animation: 2s  infinite;
+}
